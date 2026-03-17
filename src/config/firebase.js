@@ -5,9 +5,9 @@ import { getAuth, GoogleAuthProvider } from 'firebase/auth';
 // Firebase config - Get from Firebase Console > Project Settings > Your apps > Web app
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "skill-sync-37fcf.firebaseapp.com",
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "skill-sync-37fcf",
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "skill-sync-37fcf.firebasestorage.app",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "skill-linked.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "skill-linked",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "skill-linked.firebasestorage.app",
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
   appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
